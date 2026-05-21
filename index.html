@@ -1,0 +1,62 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Interactive Quiz Game</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <div class="background-shapes">
+    <span class="shape1"></span>
+    <span class="shape2"></span>
+    <span class="shape3"></span>
+    <span class="shape4"></span>
+  </div>
+
+  <div class="quiz-container">
+
+    <!-- Header -->
+    <div class="top-section">
+      <div class="task-box">TASK 03</div>
+      <h1>QUIZ GAME APPLICATION</h1>
+      <p class="description">
+        Test your knowledge with this interactive quiz application.
+        Answer all questions and check your final score instantly.
+      </p>
+    </div>
+
+    <!-- Quiz Box -->
+    <div class="quiz-box">
+
+      <div class="quiz-header">
+        <h2 id="question">Question Text</h2>
+        <span id="question-number">1 / 5</span>
+      </div>
+
+      <div id="answer-buttons" class="answer-buttons">
+      </div>
+
+      <div class="bottom-section">
+        <button id="next-btn">Next Question</button>
+      </div>
+
+    </div>
+
+    <!-- Result Section -->
+    <div class="result-box hide" id="result-box">
+      <h2>Quiz Completed 🎉</h2>
+      <p id="score-text"></p>
+      <button onclick="restartQuiz()">Play Again</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
